@@ -30,7 +30,7 @@ public class SeparateUseClient implements ClientModInitializer {
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
-            if (mc.player == null || mc.screen != null) return;
+            if (mc.player == null) return;
 
             while (PLACE_KEY.consumeClick()) {
                 allowPlacing = true;
