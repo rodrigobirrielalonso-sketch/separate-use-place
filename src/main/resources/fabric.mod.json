@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "separateuse",
+  "version": "1.0.0",
+  "name": "Separate Use and Place",
+  "description": "Separa usar ítem y colocar bloques en teclas distintas.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.separateuse.SeparateUseClient"]
+  },
+  "mixins": ["separateuse.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
